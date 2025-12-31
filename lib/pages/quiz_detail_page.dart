@@ -6,7 +6,7 @@ import 'package:celoe_lms_app/pages/kelas_dashboard_page.dart';
 class QuizDetailPage extends StatelessWidget {
   const QuizDetailPage({super.key});
 
-  static const primaryRed = Color(0xFFB74848);
+  static const primaryColor = Color(0xFF2E86AB); // Modern teal-blue
 
   @override
   Widget build(BuildContext context) {
@@ -15,7 +15,7 @@ class QuizDetailPage extends StatelessWidget {
 
       /// APP BAR
       appBar: AppBar(
-        backgroundColor: primaryRed,
+        backgroundColor: primaryColor,
         elevation: 0,
         leading: IconButton(
           icon: const Icon(Icons.arrow_back),

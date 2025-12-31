@@ -9,7 +9,7 @@ class QuizQuestionPage2 extends StatefulWidget {
 }
 
 class _QuizQuestionPage2State extends State<QuizQuestionPage2> {
-  static const primaryRed = Color(0xFFB74848);
+  static const primaryColor = Color(0xFF2E86AB); // Modern teal-blue
 
   int? selectedOption = 2; // C. Konsistensi
 
@@ -28,7 +28,7 @@ class _QuizQuestionPage2State extends State<QuizQuestionPage2> {
 
       /// APP BAR
       appBar: AppBar(
-        backgroundColor: primaryRed,
+        backgroundColor: primaryColor,
         elevation: 0,
         centerTitle: true,
         title: const Text('Quiz Review 1', style: TextStyle(fontSize: 14)),
@@ -82,7 +82,7 @@ class _QuizQuestionPage2State extends State<QuizQuestionPage2> {
         scrollDirection: Axis.horizontal,
         children: [
           _numberCircle(1, Colors.green), // sudah selesai
-          _numberCircle(2, primaryRed), // aktif
+          _numberCircle(2, primaryColor), // aktif
           for (int i = 3; i <= 15; i++) _numberCircle(i, Colors.white),
         ],
       ),

@@ -9,7 +9,7 @@ class QuizQuestionPage3 extends StatefulWidget {
 }
 
 class _QuizQuestionPage3State extends State<QuizQuestionPage3> {
-  static const primaryRed = Color(0xFFB74848);
+  static const primaryColor = Color(0xFF2E86AB); // Modern teal-blue
 
   int? selectedOption = 0; // A. Jenis Kelamin (contoh terpilih)
 
@@ -28,7 +28,7 @@ class _QuizQuestionPage3State extends State<QuizQuestionPage3> {
 
       /// APP BAR
       appBar: AppBar(
-        backgroundColor: primaryRed,
+        backgroundColor: primaryColor,
         elevation: 0,
         centerTitle: true,
         title: const Text('Quiz Review 1', style: TextStyle(fontSize: 14)),
@@ -85,7 +85,7 @@ class _QuizQuestionPage3State extends State<QuizQuestionPage3> {
           for (int i = 1; i <= 14; i++) _numberCircle(i, Colors.green),
 
           // Nomor 15 = step akhir / submit (MERAH)
-          _numberCircle(15, primaryRed),
+          _numberCircle(15, primaryColor),
         ],
       ),
     );

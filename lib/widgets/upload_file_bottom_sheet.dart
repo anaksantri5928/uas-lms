@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 class UploadFileBottomSheet extends StatelessWidget {
   const UploadFileBottomSheet({super.key});
 
-  static const primaryRed = Color(0xFFB74848);
+  static const primaryColor = Color(0xFF2E86AB); // Modern teal-blue
 
   @override
   Widget build(BuildContext context) {

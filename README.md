@@ -11,7 +11,7 @@ CeLOE LMS App adalah aplikasi mobile yang dirancang untuk memudahkan mahasiswa d
 - **Halaman Beranda (Home)**: Menampilkan tugas yang akan datang, pengumuman terakhir, dan progres kelas.
 - **Kelas Saya**: Daftar kelas yang diikuti mahasiswa dengan informasi progres dan sampul gambar unik untuk setiap mata kuliah.
 - **Notifikasi**: Menampilkan notifikasi terkait tugas, kuis, dan pengumuman.
-- **Navigasi Bottom**: Bottom navigation bar dengan sudut melengkung, warna merah primer, dan efek bayangan halus.
+- **Navigasi Bottom**: Bottom navigation bar dengan sudut melengkung, warna biru teal primer, dan efek bayangan halus.
 - **Detail Pengumuman**: Halaman detail pengumuman dengan banner gambar.
 - **Dashboard Kelas**: Halaman dashboard untuk setiap kelas dengan materi dan tugas.
 
@@ -72,7 +72,7 @@ lib/
 
 ## Konfigurasi
 
-- **Warna Primer**: `#B74848` (Merah CeLOE)
+- **Warna Primer**: `#2E86AB` (Teal Biru Modern)
 - **Font**: Default Flutter font
 - **Gambar Asset**: Pastikan semua gambar ditempatkan di folder `assets/` dan direferensikan dengan benar di kode.
 

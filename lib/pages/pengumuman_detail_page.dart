@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 class PengumumanDetailPage extends StatelessWidget {
   const PengumumanDetailPage({super.key});
 
-  static const primaryRed = Color(0xFFB74848);
+  static const primaryColor = Color(0xFF2E86AB); // Modern teal-blue
 
   @override
   Widget build(BuildContext context) {
@@ -95,7 +95,7 @@ class PengumumanDetailPage extends StatelessWidget {
       /// BOTTOM NAV
       bottomNavigationBar: BottomNavigationBar(
         currentIndex: 0,
-        backgroundColor: primaryRed,
+        backgroundColor: primaryColor,
         selectedItemColor: Colors.white,
         unselectedItemColor: Colors.white70,
         items: const [

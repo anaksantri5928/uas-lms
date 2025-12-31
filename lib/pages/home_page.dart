@@ -8,7 +8,9 @@ import 'package:celoe_lms_app/pages/kelas_dashboard_page.dart';
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
 
-  static const primaryRed = Color(0xFFB74848);
+  static const primaryColor = Color(0xFF2E86AB); // Modern teal-blue
+  static const secondaryColor = Color(0xFFA23B72); // Complementary color
+  static const backgroundColor = Color(0xFFF1F8FD); // Light background
 
   @override
   Widget build(BuildContext context) {
@@ -18,7 +20,7 @@ class HomePage extends StatelessWidget {
       /// BOTTOM NAVIGATION
       bottomNavigationBar: Container(
         decoration: BoxDecoration(
-          color: primaryRed,
+          color: primaryColor,
           borderRadius: const BorderRadius.only(
             topLeft: Radius.circular(24),
             topRight: Radius.circular(24),
@@ -95,7 +97,7 @@ class HomePage extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.fromLTRB(16, 48, 16, 24),
       decoration: const BoxDecoration(
-        color: primaryRed,
+        color: primaryColor,
         borderRadius: BorderRadius.only(
           bottomLeft: Radius.circular(20),
           bottomRight: Radius.circular(20),
@@ -146,7 +148,7 @@ class HomePage extends StatelessWidget {
                   CircleAvatar(
                     radius: 10,
                     backgroundColor: Colors.white,
-                    child: Icon(Icons.person, size: 14, color: primaryRed),
+                    child: Icon(Icons.person, size: 14, color: primaryColor),
                   ),
                 ],
               ),
@@ -176,7 +178,7 @@ class HomePage extends StatelessWidget {
         width: double.infinity,
         padding: const EdgeInsets.all(16),
         decoration: BoxDecoration(
-          color: primaryRed,
+          color: primaryColor,
           borderRadius: BorderRadius.circular(16),
         ),
         child: Column(
@@ -321,7 +323,7 @@ class HomePage extends StatelessWidget {
                 const SizedBox(height: 6),
                 LinearProgressIndicator(
                   value: progress,
-                  color: primaryRed,
+                  color: primaryColor,
                   backgroundColor: Colors.grey.shade300,
                 ),
                 const SizedBox(height: 4),

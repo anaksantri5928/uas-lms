@@ -12,7 +12,7 @@ class LoginPage extends StatefulWidget {
 class _LoginPageState extends State<LoginPage> {
   bool _obscurePassword = true;
 
-  static const primaryRed = Color(0xFFB74848);
+  static const primaryColor = Color(0xFF2E86AB); // Modern teal-blue
 
   @override
   Widget build(BuildContext context) {
@@ -47,7 +47,7 @@ class _LoginPageState extends State<LoginPage> {
             child: Center(
               child: CircleAvatar(
                 radius: 32,
-                backgroundColor: primaryRed,
+                backgroundColor: primaryColor,
                 child: const Icon(
                   Icons.lock_outline,
                   color: Colors.white,
@@ -86,7 +86,7 @@ class _LoginPageState extends State<LoginPage> {
                         decoration: InputDecoration(
                           labelText: 'Email 365',
                           focusedBorder: UnderlineInputBorder(
-                            borderSide: BorderSide(color: primaryRed, width: 2),
+                            borderSide: BorderSide(color: primaryColor, width: 2),
                           ),
                         ),
                       ),
@@ -99,7 +99,7 @@ class _LoginPageState extends State<LoginPage> {
                         decoration: InputDecoration(
                           labelText: 'Password',
                           focusedBorder: const UnderlineInputBorder(
-                            borderSide: BorderSide(color: primaryRed, width: 2),
+                            borderSide: BorderSide(color: primaryColor, width: 2),
                           ),
                           suffixIcon: IconButton(
                             icon: Icon(
@@ -124,7 +124,7 @@ class _LoginPageState extends State<LoginPage> {
                         height: 48,
                         child: ElevatedButton(
                           style: ElevatedButton.styleFrom(
-                            backgroundColor: primaryRed,
+                            backgroundColor: primaryColor,
                             shape: RoundedRectangleBorder(
                               borderRadius: BorderRadius.circular(24),
                             ),
@@ -156,7 +156,7 @@ class _LoginPageState extends State<LoginPage> {
                           },
                           child: const Text(
                             'Bantuan ?',
-                            style: TextStyle(color: primaryRed),
+                            style: TextStyle(color: primaryColor),
                           ),
                         ),
                       ),
@@ -175,7 +175,7 @@ class _LoginPageState extends State<LoginPage> {
             alignment: Alignment.bottomCenter,
             child: ClipPath(
               clipper: BottomWaveClipper(),
-              child: Container(height: 140, color: primaryRed),
+              child: Container(height: 140, color: primaryColor),
             ),
           ),
         ],

@@ -4,7 +4,7 @@ import 'package:celoe_lms_app/pages/pengumuman_detail_page.dart';
 class PengumumanPage extends StatelessWidget {
   const PengumumanPage({super.key});
 
-  static const primaryRed = Color(0xFFB74848);
+  static const primaryColor = Color(0xFF2E86AB); // Modern teal-blue
 
   @override
   Widget build(BuildContext context) {
@@ -56,7 +56,7 @@ class PengumumanPage extends StatelessWidget {
       /// BOTTOM NAV
       bottomNavigationBar: BottomNavigationBar(
         currentIndex: 0,
-        backgroundColor: primaryRed,
+        backgroundColor: primaryColor,
         selectedItemColor: Colors.white,
         unselectedItemColor: Colors.white70,
         items: const [

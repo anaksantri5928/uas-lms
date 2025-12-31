@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 class QuizReviewDetailPage extends StatelessWidget {
   const QuizReviewDetailPage({super.key});
 
-  static const primaryRed = Color(0xFFB74848);
+  static const primaryColor = Color(0xFF2E86AB); // Modern teal-blue
 
   @override
   Widget build(BuildContext context) {
@@ -12,7 +12,7 @@ class QuizReviewDetailPage extends StatelessWidget {
 
       /// APP BAR
       appBar: AppBar(
-        backgroundColor: primaryRed,
+        backgroundColor: primaryColor,
         elevation: 0,
         centerTitle: true,
         title: const Text('Quiz Review 1', style: TextStyle(fontSize: 14)),

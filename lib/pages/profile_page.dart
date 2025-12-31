@@ -8,7 +8,7 @@ class ProfilePage extends StatefulWidget {
 }
 
 class _ProfilePageState extends State<ProfilePage> {
-  static const primaryRed = Color(0xFFB74848);
+  static const primaryColor = Color(0xFF2E86AB); // Modern teal-blue
 
   int _activeTab = 2; // 0=About Me, 1=Kelas, 2=Edit Profile
 
@@ -46,7 +46,7 @@ class _ProfilePageState extends State<ProfilePage> {
     return Container(
       width: double.infinity,
       padding: const EdgeInsets.fromLTRB(16, 48, 16, 24),
-      color: primaryRed,
+      color: primaryColor,
       child: Column(
         children: [
           Align(
@@ -266,7 +266,7 @@ class _ProfilePageState extends State<ProfilePage> {
   Widget _bottomNav() {
     return BottomNavigationBar(
       currentIndex: 0,
-      backgroundColor: primaryRed,
+      backgroundColor: primaryColor,
       selectedItemColor: Colors.white,
       unselectedItemColor: Colors.white70,
       items: const [

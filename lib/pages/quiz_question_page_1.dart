@@ -9,7 +9,7 @@ class QuizQuestionPage extends StatefulWidget {
 }
 
 class _QuizQuestionPageState extends State<QuizQuestionPage> {
-  static const primaryRed = Color(0xFFB74848);
+  static const primaryColor = Color(0xFF2E86AB); // Modern teal-blue
 
   int currentQuestion = 1;
   int totalQuestion = 15;
@@ -30,7 +30,7 @@ class _QuizQuestionPageState extends State<QuizQuestionPage> {
 
       /// APP BAR
       appBar: AppBar(
-        backgroundColor: primaryRed,
+        backgroundColor: primaryColor,
         elevation: 0,
         centerTitle: true,
         title: const Text('Quiz Review 1', style: TextStyle(fontSize: 14)),
@@ -119,7 +119,7 @@ class _QuizQuestionPageState extends State<QuizQuestionPage> {
               width: 32,
               alignment: Alignment.center,
               decoration: BoxDecoration(
-                color: isActive ? primaryRed : Colors.white,
+                color: isActive ? primaryColor : Colors.white,
                 borderRadius: BorderRadius.circular(16),
                 border: Border.all(color: Colors.grey.shade400),
               ),

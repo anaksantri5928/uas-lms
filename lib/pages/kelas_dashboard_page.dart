@@ -10,7 +10,7 @@ class KelasDashboardPage extends StatefulWidget {
 }
 
 class _KelasDashboardPageState extends State<KelasDashboardPage> {
-  static const primaryRed = Color(0xFFB74848);
+  static const primaryColor = Color(0xFF2E86AB); // Modern teal-blue
   int _activeTab = 0; // 0 = Materi, 1 = Tugas & Kuis
 
   @override
@@ -20,7 +20,7 @@ class _KelasDashboardPageState extends State<KelasDashboardPage> {
 
       /// APP BAR
       appBar: AppBar(
-        backgroundColor: primaryRed,
+        backgroundColor: primaryColor,
         elevation: 0,
         leading: IconButton(
           icon: const Icon(Icons.arrow_back),
@@ -42,7 +42,7 @@ class _KelasDashboardPageState extends State<KelasDashboardPage> {
       /// BOTTOM NAVIGATION
       bottomNavigationBar: BottomNavigationBar(
         currentIndex: 1,
-        backgroundColor: primaryRed,
+        backgroundColor: primaryColor,
         selectedItemColor: Colors.white,
         unselectedItemColor: Colors.white70,
         items: const [

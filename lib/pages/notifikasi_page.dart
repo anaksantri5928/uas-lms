@@ -5,7 +5,7 @@ import 'package:celoe_lms_app/pages/kelas_saya_page.dart';
 class NotifikasiPage extends StatelessWidget {
   const NotifikasiPage({super.key});
 
-  static const primaryRed = Color(0xFFB74848);
+  static const primaryColor = Color(0xFF2E86AB); // Modern teal-blue
 
   @override
   Widget build(BuildContext context) {
@@ -66,7 +66,7 @@ class NotifikasiPage extends StatelessWidget {
       /// BOTTOM NAV
       bottomNavigationBar: Container(
         decoration: BoxDecoration(
-          color: primaryRed,
+          color: primaryColor,
           borderRadius: const BorderRadius.only(
             topLeft: Radius.circular(24),
             topRight: Radius.circular(24),

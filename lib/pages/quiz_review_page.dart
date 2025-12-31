@@ -5,7 +5,7 @@ import 'package:celoe_lms_app/pages/quiz_detail_page.dart';
 class QuizReviewPage extends StatelessWidget {
   const QuizReviewPage({super.key});
 
-  static const primaryRed = Color(0xFFB74848);
+  static const primaryColor = Color(0xFF2E86AB); // Modern teal-blue
 
   @override
   Widget build(BuildContext context) {
@@ -14,7 +14,7 @@ class QuizReviewPage extends StatelessWidget {
 
       /// APP BAR
       appBar: AppBar(
-        backgroundColor: primaryRed,
+        backgroundColor: primaryColor,
         elevation: 0,
         centerTitle: true,
         title: const Text('Review Jawaban', style: TextStyle(fontSize: 14)),

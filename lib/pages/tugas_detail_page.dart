@@ -4,7 +4,7 @@ import 'package:celoe_lms_app/widgets/upload_file_bottom_sheet.dart';
 class TugasDetailPage extends StatelessWidget {
   const TugasDetailPage({super.key});
 
-  static const primaryRed = Color(0xFFB74848);
+  static const primaryColor = Color(0xFF2E86AB); // Modern teal-blue
 
   @override
   Widget build(BuildContext context) {
@@ -13,7 +13,7 @@ class TugasDetailPage extends StatelessWidget {
 
       /// APP BAR
       appBar: AppBar(
-        backgroundColor: primaryRed,
+        backgroundColor: primaryColor,
         elevation: 0,
         leading: IconButton(
           icon: const Icon(Icons.arrow_back),
